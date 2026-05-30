@@ -12,7 +12,7 @@ public class armstrong {
             if (sum==i){
                 System.out.println(i+" is a armstrong number");
             }
-
+// armstrong number code
         }
     }
 }
